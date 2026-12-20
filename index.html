@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b1728">
+  <title>Focus — To-Do</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="workspace">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">F</span>
+        <span>FOCUS SPACE</span>
+      </div>
+      <span class="top-note">One step at a time</span>
+    </header>
+
+    <section class="intro">
+      <p class="eyebrow">YOUR DAILY WORKSPACE</p>
+      <h1>Make room for<br><span>what matters.</span></h1>
+      <p class="intro-copy">A clear mind starts with a clear list.</p>
+    </section>
+
+    <section class="task-panel" aria-label="To-do list">
+      <div class="panel-heading">
+        <div>
+          <p class="section-kicker">YOUR TASKS</p>
+          <h2>Today’s focus</h2>
+        </div>
+        <span class="live-dot" aria-label="Task list ready"></span>
+      </div>
+
+      <form id="taskForm" class="add-form">
+        <span class="plus" aria-hidden="true">+</span>
+        <input type="text" id="taskInput" placeholder="What needs your attention?" aria-label="New task" autocomplete="off">
+        <button type="submit">Add task <span aria-hidden="true">↗</span></button>
+      </form>
+
+      <div class="list-toolbar">
+        <div class="filters" aria-label="Filter tasks">
+          <button type="button" data-filter="all" class="active">All</button>
+          <button type="button" data-filter="active">To do</button>
+          <button type="button" data-filter="done">Completed</button>
+        </div>
+        <p class="list-hint">YOUR PROGRESS</p>
+      </div>
+
+      <ul id="taskList"></ul>
+
+      <footer class="panel-footer">
+        <p id="counter">0 tasks left</p>
+        <button type="button" id="clearBtn">Clear completed <span aria-hidden="true">×</span></button>
+      </footer>
+    </section>
+
+    <p class="bottom-note"><span>✦</span> Small progress is still progress.</p>
+  </main>
+</body>
+</html>
